@@ -85,6 +85,8 @@
       { name: "scss import", value: "The scss import should be isolated at the end. " },
       { name: "remove comment", value: "This comment should be removed." },
       { name: "dictionary", value: "Please use dictionary key. " },
+      { name: "typo", value: "There is a typo here. " },
+      { name: "done", value: "It's done!" },
     ];
 
     buttons.forEach(({ name, value }) => {
