@@ -3,7 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      1.4
 // @description  Toggle <details> for DevOpsBot and add quick-insert buttons in PR comments (unified style)
-// @match        https://dev.azure.com/rndexperience/RnDExperienceV4/_git/RnDExperienceV4/pullrequest/*
+// @match        https://dev.azure.com/rndexperience/RnDExperienceV4/_git/Bloomeo/pullrequest/*
 // @grant        none
 // ==/UserScript==
 
