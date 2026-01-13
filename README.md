@@ -48,5 +48,7 @@ const buttons = [
 
 ## Screenshots
 
-![alt text](image.png)
+<img width="871" height="349" alt="image" src="https://github.com/user-attachments/assets/947f4862-8769-45af-bd45-200ec4468146" />
+
 ![alt text](image-1.png)
+
